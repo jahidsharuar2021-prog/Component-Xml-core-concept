@@ -1,16 +1,31 @@
 
 import './App.css'
 import Todo from './Todo.jsx';
+import Actor from './Actor.jsx';
+import Singer from './Singer.jsx';
 function App() {
-  const time=50;
-
+  // const time=50;
+  const actors=['Bappa Raj','Omar sunny','Salman Shah','Jasim','Anwar']
+   const singers=[
+    {id:1, name:'Dr.Mahfuz',age:68},
+    {id:2, name:'Tahsan',age:45},
+    {id:3, name:'shuvro Dev',age:57},
+   ]
   return (
     <>
-    <h1>React core concept</h1>
+     <h1>React core concept</h1>
+     {/* {
+      actors.map(actor=> <Actor actor={actor}></Actor>)
+     }; */}
+     {
+      singers.map(singer=> <Singer key={singer.id} singer={singer} ></Singer>)
+     }
+
+    {/* <h1>React core concept</h1>
     <Todo task="Learn React" isdone={true} time={time}></Todo>
     <Todo task="Learn React" isdone={true} ></Todo>
     <Todo task="Take shower" isdone={true} ></Todo>
-    <Todo task="Js revesion" isdone={false} time={100} ></Todo>
+    <Todo task="Js revesion" isdone={false} time={50} ></Todo> */}
    
 
 
