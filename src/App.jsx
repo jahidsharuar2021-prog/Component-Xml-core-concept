@@ -3,6 +3,7 @@ import './App.css'
 import Todo from './Todo.jsx';
 import Actor from './Actor.jsx';
 import Singer from './Singer.jsx';
+import Library from './Library.jsx';
 function App() {
   // const time=50;
   const actors=['Bappa Raj','Omar sunny','Salman Shah','Jasim','Anwar']
@@ -10,10 +11,18 @@ function App() {
     {id:1, name:'Dr.Mahfuz',age:68},
     {id:2, name:'Tahsan',age:45},
     {id:3, name:'shuvro Dev',age:57},
+   ];
+
+   const books=[
+    {id:1,name:'physics',price:250},
+    {id:2,name:'chemistry',price:350},
+    {id:3,name:'Biology',price:350},
+   
    ]
   return (
     <>
      <h1>React core concept</h1>
+     <Library books={books}></Library>
      {/* {
       actors.map(actor=> <Actor actor={actor}></Actor>)
      }; */}
